@@ -1,0 +1,7 @@
+Browser Requirements Sample
+
+1. The system shall allow users to log in using their email and password.
+2. The homepage shall display a search bar at the top.
+3. The user shall be able to add items to the shopping cart from the product page.
+4. The checkout process shall support credit card and PayPal payments.
+5. The system shall display an order confirmation page after successful checkout.

@@ -1,0 +1,26 @@
+
+
+
+fastapi
+uvicorn
+python-dotenv
+requests
+openai
+python-multipart
+pandas
+pdfplumber
+python-docx
+numpy
+typing-extensions
+starlette
+httpx
+setuptools
+wheel
+playwright==1.44.0
+
+# Database/ORM for PostgreSQL
+sqlalchemy
+asyncpg
+alembic
+
+psycopg2-binary

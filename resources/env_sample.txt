@@ -1,0 +1,13 @@
+# Jira credentials
+VITE_JIRA_BASE_URL=https://raviamarala.atlassian.net
+VITE_JIRA_EMAIL=raviamarala@gmail.com
+VITE_JIRA_API_TOKEN=ATATT3xFfGF0Io7v5nZt0d0r59me76Rqwv4FAg036P9FBtKflVrVAQnNZUXa5H4NLsXL9IIv-QfUc6Ygi2ZlOejBKURUqXIsHbvUUz0doXCe7O-Xq14Wfu_MFjVnzO9fbhR-gJXfRcUfya-sJbFX49WpY5CBAS_L54QcbDd0XpBmSKTC3oeY_jY=77973FA0
+VITE_JIRA_BOARD_ID=34
+
+# OpenAI API Key for browser-use and LLM agents
+OPENAI_API_KEY=sk-giles-YEX2nnu3yh96ltyUmn5HT3BlbkFJQwJ0F7bDQZVr0CUEm4nj
+
+JIRA_BASE_URL=https://raviamarala.atlassian.net
+JIRA_EMAIL=raviamarala@gmail.com
+JIRA_API_TOKEN=ATATT3xFfGF0F-dqvtlvDXxMwvtKeyg3rt5JuDNNaVrIwnQAtArx9NRdkAOtmmQ1lm02B-WekLSMJv1IlZiJUQD_9fH5ciHveV0vIpMXUyO1fgvFHHZyxi6KekDbSpK5f-Mj2W7-tNQvw0pdg36XoQwMR4etfVKvKGiCIHfYDM516fbalTQXdOw=D9C6CCCC
+JIRA_BOARD_ID=34

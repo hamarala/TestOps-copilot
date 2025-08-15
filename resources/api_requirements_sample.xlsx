@@ -1,0 +1,6 @@
+Title,Summary
+API-001: Get User,As an API client I want to retrieve user details by user ID
+API-002: Create User,As an API client I want to create a new user with valid data
+API-003: Update User,As an API client I want to update user details for a given user ID
+API-004: Delete User,As an API client I want to delete a user by user ID
+API-005: List Users,As an API client I want to retrieve a list of all users

@@ -1,0 +1,5 @@
+BR-001: Login Functionality | As a user I want to log in with valid credentials so that I can access my account
+BR-002: Logout Functionality | As a user I want to log out so that my session is securely ended
+BR-003: Search Feature | As a user I want to search for products so that I can find items quickly
+BR-004: Add to Cart | As a user I want to add products to my cart so that I can purchase them later
+BR-005: Checkout | As a user I want to complete my purchase using valid payment details

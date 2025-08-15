@@ -1,0 +1,7 @@
+API Requirements Sample
+
+1. The API shall authenticate requests using OAuth 2.0.
+2. The API shall return a 200 status code for successful GET requests to /users.
+3. The API shall return a 404 status code for requests to non-existent resources.
+4. The API shall support JSON and XML response formats.
+5. The API shall log all failed authentication attempts.

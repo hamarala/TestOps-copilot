@@ -1,0 +1,9 @@
+Title,Steps,Expected,Priority,Type,Automation Type,User Story,Test Purpose,Folder
+Login with valid credentials,1. Open the login page. 2. Enter a valid email and password. 3. Click 'Login'.,User is redirected to the dashboard.,High,positive,None,KFA-2,Regression,zzDELETE
+Login with invalid credentials,1. Open the login page. 2. Enter an invalid email or password. 3. Click 'Login'.,An error message is shown for invalid credentials.,High,negative,None,KFA-2,Regression,zzDELETE
+Login with empty credentials,1. Open the login page. 2. Leave email and password fields empty. 3. Click 'Login'.,An error message is shown indicating that fields cannot be empty.,Medium,negative,None,KFA-2,Regression,zzDELETE
+Login with maximum length username,1. Open the login page. 2. Enter a username with maximum allowed length and a valid password. 3. Click 'Login'.,User is redirected to the dashboard.,Medium,boundary,None,KFA-2,Regression,zzDELETE
+Login with special characters in username,1. Open the login page. 2. Enter a username with special characters and a valid password. 3. Click 'Login'.,User is redirected to the dashboard.,Medium,positive,None,KFA-2,Regression,zzDELETE
+Login with special characters in password,1. Open the login page. 2. Enter a valid username and a password with special characters. 3. Click 'Login'.,User is redirected to the dashboard.,Medium,positive,None,KFA-2,Regression,zzDELETE
+Login with whitespace in username,1. Open the login page. 2. Enter a username with leading/trailing whitespace and a valid password. 3. Click 'Login'.,User is redirected to the dashboard.,Low,boundary,None,KFA-2,Regression,zzDELETE
+Login with whitespace in password,1. Open the login page. 2. Enter a valid username and a password with leading/trailing whitespace. 3. Click 'Login'.,User is redirected to the dashboard.,Low,boundary,None,KFA-2,Regression,zzDELETE
